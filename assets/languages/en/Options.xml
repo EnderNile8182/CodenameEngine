@@ -120,18 +120,17 @@
 
 			<str id="fpsCounterFlixel-name">Show Flixel Info</str>
 			<str id="fpsCounterFlixel-desc">If checked, will display information relating to Flixel on the debug FPS Counter menu.</str>
-		
+
 			<str id="fpsCounterSystem-name">Show System Info</str>
 			<str id="fpsCounterSystem-desc">If checked, will display information relating to your system on the debug FPS Counter menu.</str>
-		
+
 			<str id="fpsCounterAssets-name">Show Assets Tree Info</str>
 			<str id="fpsCounterAssets-desc">If checked, will display information relating to the assets tree on the debug FPS Counter menu.</str>
-		
+
 			<str id="fpsCounterStats-name">Show Stats Info</str>
 			<str id="fpsCounterStats-desc">If checked, will Fuck idk</str>
 		</group>
 	</group>
-
 	<group name="GameplayOptions" prefix="GameplayOptions.">
 		<str id="downscroll-name">Downscroll</str>
 		<str id="downscroll-desc">If checked, notes will go from up to down instead of down to up, as if they're falling.</str>
