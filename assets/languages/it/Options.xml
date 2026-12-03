@@ -24,7 +24,7 @@
 		<str id="optionsTree.miscellaneous-name">Varie</str>
 		<str id="optionsTree.miscellaneous-desc">Usa questo menu per resettare i dati salvati e le impostazioni dell'engine.</str>
 
-		<str id="optionsTree.debug-name">Opzioni di Debug</str>
+		<str id="optionsTree.debug-name">Debug</str>
 		<str id="optionsTree.debug-desc">Opzioni di Debug per la Modalità Sviluppatore.</str>
 	</group>
 
@@ -66,7 +66,7 @@
 	</group>
 
 	<group name="AppearanceOptions" prefix="AppearanceOptions.">
-		<str id="framePacer-name">Sincronizzatore</str>
+		<str id="framePacer-name">Sincr.</str>
 		<str id="framePacer-desc">Lo Schermo adatta il framerate alla frequenza di aggiornamento del tuo monitor e attiva la sincronizzazione delle scanline e l'allineamento dell'invio; l'opzione Framerate è disattivata mentre è attiva. Adattivo le attiva solo quando il framerate corrisponde alla frequenza di aggiornamento o a una sua divisione esatta (1/2, 1/4...). Spento torna al comportamento precedente. Illimitato rimuove del tutto il limite di framerate. La sincronizzazione costa circa 0,3 ms di latenza in input: a schermo intero la linea di tearing resta fissata al bordo dello schermo, fuori dalla vista, e in finestra ogni frame viene mostrato invece di andare a scatti.</str>
 		<str id="framePacer-off">Spento</str>
 		<str id="framePacer-adaptive">Adattivo</str>
@@ -79,19 +79,19 @@
 		<str id="fpsCounter-name">Contatore FPS</str>
 		<str id="fpsCounter-desc">Se attivato, mostra il Framerate e il Contatore della Memoria in alto a sinistra.</str>
 
-		<str id="fpsAdvanced-name">Opzioni Aggiuntive</str>
+		<str id="fpsAdvanced-name">Impostaz. Avanzate</str>
 		<str id="fpsAdvanced-desc">Usa questo menù per abilitare le categorie sulle informazioni di debug del contatore degli FPS</str>
 
 		<str id="flashingMenu-name">Lampeggio Menu</str>
 		<str id="flashingMenu-desc">Se disattivato, disabiliterà le luci lampeggianti quando selezioni un'opzione nel Menu Principale, e gli altri lampeggi saranno più lenti.</str>
 
-		<str id="colorHealthBar-name">Barra della salute colorata</str>
+		<str id="colorHealthBar-name">Color. Barra di Salute</str>
 		<str id="colorHealthBar-desc">Se disattivato, il gioco utilizzerà la barra rossa/verde originale dalla week 6 di fnf.</str>
 
-		<str id="week6PixelPerfect-name">Effetto Pixel Perfetti</str>
+		<str id="week6PixelPerfect-name">Effetto Pixel-Perfect</str>
 		<str id="week6PixelPerfect-desc">Se attivato, la Week 6 o altri palcoscenici pixel avranno ogni pixel allineato con i pixel sullo schermo.</str>
 
-		<str id="discordRPC-name">Discord RPC</str>
+		<str id="discordRPC-name">RPC di Discord</str>
 		<str id="discordRPC-desc">Se disattivato, Codename Engine e le sue mod non saranno mostrate nel widget "Sta giocando".</str>
 
 		<group name="AppearanceOptionsAdvanced" prefix="Advanced.">
@@ -104,30 +104,30 @@
 			<str id="antialiasing-name">Antialiasing</str>
 			<str id="antialiasing-desc">Se disattivato, disabiliterà l'antialiasing su ogni sprite. Può aumentare le prestazioni, al costo di sprite più pixelate e accentuate.</str>
 
-			<str id="lowMemoryMode-name">Memoria bassa</str>
+			<str id="lowMemoryMode-name">Uso di memoria basso</str>
 			<str id="lowMemoryMode-desc">Se attivato, disabiliterà determinati elementi negli sfondi per ridurre l'utilizzo di memoria.</str>
 
-			<str id="gameplayShaders-name">Shaders in gioco</str>
+			<str id="gameplayShaders-name">Shaders di gioco</str>
 			<str id="gameplayShaders-desc">Se disattivato, le shaders in gioco (effetti grafici come l'aberrazione cromatica di Thorns) non verranno caricate; questo potrebbe giovare ai dispositivi più deboli.</str>
 
-			<str id="gpuOnlyBitmaps-name">Sprite Solo-Per-VRAM</str>
+			<str id="gpuOnlyBitmaps-name">Sprite Solo-VRAM</str>
 			<str id="gpuOnlyBitmaps-desc">Se attivato, conserverà i bitmap solo nella GPU, risparmiando TANTA memoria (SPERIMENTALE). Disattivare questa opzione farà consumare molta più memoria, specialmente con le sprite più grandi. Se non sei sicuro, lascia questa opzione attivata.</str>
 		</group>
 
 		<group name="AppearanceOptionsFramerate" prefix="Advanced.">
-			<str id="fpsCounterConductor-name">Mostra Info sul Conductor</str>
+			<str id="fpsCounterConductor-name">Info sul Conductor</str>
 			<str id="fpsCounterConductor-desc">Se abilitato, mostrerà informazioni sul conductor nel menù di debug del Contatore degli FPS.</str>
 
-			<str id="fpsCounterFlixel-name">Mostra Info su Flixel</str>
+			<str id="fpsCounterFlixel-name">Info su Flixel</str>
 			<str id="fpsCounterFlixel-desc">Se abilitato, mostreerà informazioni relative a Flixel nel menù di debug del Contatore degli FPS.</str>
 
-			<str id="fpsCounterSystem-name">Mostra Info sul Sistema</str>
+			<str id="fpsCounterSystem-name">Info sul Sistema</str>
 			<str id="fpsCounterSystem-desc">Se abilitato, mostrerà informazioni relative al tuo sistema operativo nel menù di debug del Contatore degli FPS.</str>
 
-			<str id="fpsCounterAssets-name">Mostra Info sulle Risorse di Gioco</str>
+			<str id="fpsCounterAssets-name">Info su Ris. di Gioco</str>
 			<str id="fpsCounterAssets-desc">Se abilitato, mostrerà informazioni sulla lista delle risorse nel menù di debug del Contatore degli FPS.</str>
 
-			<str id="fpsCounterStats-name">Mostra Info sulle Statistiche di Gioco</str>
+			<str id="fpsCounterStats-name">Info su Stat. di Gioco</str>
 			<str id="fpsCounterStats-desc">Se abilitato, farà cose, che ne so...</str>
 		</group>
 	</group>
@@ -144,8 +144,8 @@
 		<str id="naughtyness-name">Volgarita'</str>
 		<str id="naughtyness-desc">Se disattivato, censorerà i filmati della Week 7 o altro.</str>
 
-		<str id="camZoomOnBeat-name">Zoom a Tempo della Telecamera</str>
-		<str id="camZoomOnBeat-desc">Se disattivato, fermerà la telecamera dallo zoommare ogni 4 battiti.</str>
+		<str id="camZoomOnBeat-name">Zoom a Tempo</str>
+		<str id="camZoomOnBeat-desc">Se disattivato, impedirà la telecamera di zoommare ogni 4 battiti.</str>
 
 		<str id="autoPause-name">Pausa automatica</str>
 		<str id="autoPause-desc">Se disattivato, cambiare finestra metterà in pausa il gioco.</str>
@@ -180,20 +180,20 @@
 		<str id="forceCrash-name">Forza un crash</str>
 		<str id="forceCrash-desc">Seleziona questa opzione per causare un crash del gioco.</str>
 
-		<str id="betaUpdates-name">Aggiornamenti di Nightly</str>
+		<str id="betaUpdates-name">Aggiornam. Nightly</str>
 		<str id="betaUpdates-desc">Se attivato, verranno incluse anche le build nightly (praticamente gli aggiornamenti commit della repository dell'engine, usando le build di Actions) durante il controllo degli aggiornamenti.</str>
 
-		<str id="checkForUpdates-name">Controllo aggiornamenti</str>
+		<str id="checkForUpdates-name">Controlla aggiornamenti</str>
 		<str id="checkForUpdates-desc">Abilita questa opzione per controllare nuovi aggiornamenti dell'Engine</str>
 		<str id="checkForUpdates-noUpdateFound">Nessun aggiornamento disponibile</str>
 
 		<str id="devMode-name">Modal. Sviluppatore</str>
 		<str id="devMode-desc">Se attivato, sarai in grado di accedere a risorse degli sviluppatori come determinati comandi, editors, opzioni per sviluppatori, ricariche di stati, console e altro.</str>
 
-		<str id="allowConfigWarning-name">Mostra Avvertimenti Modpack</str>
+		<str id="allowConfigWarning-name">Mostra Avv. Modpack</str>
 		<str id="allowConfigWarning-desc">Se attivato, verrà visualizzato un popup all'inizio del gioco se sono presenti avvisi sul modpack, come configurazioni mancanti, versioni incompatibili e altro</str>
 
-		<str id="resetSaveData-name">Reimposta Dati di Salvataggio</str>
+		<str id="resetSaveData-name">Reimposta Dati di Salv.</str>
 		<str id="resetSaveData-desc">Seleziona questa opzione per reimpostare i tuoi dati di salvataggio. Quest'azione rimuoverà anche tutti i tuoi punteggi.</str>
 	</group>
 
@@ -207,52 +207,52 @@
 		<str id="useNativeConsole-name">Usa Console Nativa</str>
 		<str id="useNativeConsole-desc">Se attivata, userà sempre la console nativa invece di quella ImGui quando premi il suo tasto dedicato.</str>
 
-		<str id="editorsResizable-name">Ridimensionamento Editor</str>
+		<str id="editorsResizable-name">Ridim. Editor</str>
 		<str id="editorsResizable-desc">Se selezionato, ciò consentirà agli editor di eseguire il rendering oltre la risoluzione base 1280x720 di FNF (consentendo maggiori dettagli e spazio...)</str>
 
-		<str id="bypassEditorsResize-name">Bypassa l'Editor Resize</str>
+		<str id="bypassEditorsResize-name">Bypassa Ridim. Editor</str>
 		<str id="bypassEditorsResize-desc">Disabilita la risoluzione minima per il ridimensionamento degli editor (è necessario che "Ridimensionamento Editor" sia abilitato).</str>
 
-		<str id="editorSFX-name">Editor SFXs</str>
+		<str id="editorSFX-name">Editor di SFXs</str>
 		<str id="editorSFX-desc">Se attivato, abiliterà suoni ad effetto quando si lavora su editors (esempio: suoneranno quando clicchi checkboxes...)</str>
 
-		<str id="charterSwapEventSides-name">Scambio di Pos. Eventi</str>
+		<str id="charterSwapEventSides-name">Scambio Posiz. Eventi</str>
 		<str id="charterSwapEventSides-desc">Se attivato, gli eventi globali saranno posizionati sulla sinistra delle strumline.</str>
 
-		<str id="editorCharterPrettyPrint-name">Visualizzaz. Formattata Chart</str>
+		<str id="editorCharterPrettyPrint-name">Formattaz. Chart</str>
 		<str id="editorCharterPrettyPrint-desc">Se attivato, i file salvati dall'Editor dei Chart saranno formattati per essere meglio leggibili</str>
 
-		<str id="editorCharacterPrettyPrint-name">Visualizzaz. Formattata Personaggi</str>
+		<str id="editorCharacterPrettyPrint-name">Formattaz. Personaggi</str>
 		<str id="editorCharacterPrettyPrint-desc">Se abilitato, i file salvati dall'Editor Personaggio saranno formattati per essere facilmente leggibili</str>
 
-		<str id="editorStagePrettyPrint-name">Visualizzaz. Formattata Palcoscenico</str>
+		<str id="editorStagePrettyPrint-name">Formattaz. Palcoscenico</str>
 		<str id="editorStagePrettyPrint-desc">Se abilitato, i file salvati dall'Editor del Palcoscenico saranno formattati per essere facilmente visibili</str>
 
 		<str id="intensiveBlur-name">Sfocatura intensa</str>
 		<str id="intensiveBlur-desc">Se attivato, userà una sfocatura maggiore che potrebbe risultare in maggiore uso di dati ma sarà più bello esteticamente</str>
 
-		<str id="charterAutoSaves-name">Autosalvataggi Editor</str>
+		<str id="charterAutoSaves-name">Autosalv. in-Editor</str>
 		<str id="charterAutoSaves-desc">Se attivato, salverà automaticamente i tuoi file nell'editor, con le opzioni elencate in basso.</str>
 
-		<str id="charterAutoSaveTime-name">Tempo di Salvataggio Automatico</str>
+		<str id="charterAutoSaveTime-name">Interv. AutoSalv.</str>
 		<str id="charterAutoSaveTime-desc">Questo controlla quanto spesso l'editor salverà i tuoi file (in secondi...) se gli Autosalvataggi sono attivi.</str>
 
-		<str id="charterAutoSaveWarningTime-name">Tempo degli Avvisi di AutoSalvataggio</str>
+		<str id="charterAutoSaveWarningTime-name">Interv. Avvisi AutoS.</str>
 		<str id="charterAutoSaveWarningTime-desc">Questo controlla quanto l'editor ti avvertirà prima di salvare in automatico (contato in secondi..., 0 per disattivare)</str>
 
-		<str id="charterAutoSavesSeparateFolder-name">Cartella degli AutoSalvataggi</str>
+		<str id="charterAutoSavesSeparateFolder-name">Cartella AutoS.</str>
 		<str id="charterAutoSavesSeparateFolder-desc">Se attivato, questo salverà i tuoi file in una cartella separata con un timestamp invece di sovrascrivere il tuo file attuale. (song/autosaves/)</str>
 
-		<str id="songOffsetAffectEditors-name">Scostamenti nell'Editor dei Chart</str>
+		<str id="songOffsetAffectEditors-name">Scost. Editor dei Chart</str>
 		<str id="songOffsetAffectEditors-desc">Se abilitato, questo attiverà l'opzione Offset Canzone anche nel Editor Chart.</str>
 
-		<str id="legacyModMenuNames-name">Nomi delle Mod Legacy</str>
+		<str id="legacyModMenuNames-name">Nominaz. Mod Legacy</str>
 		<str id="legacyModMenuNames-desc">Se attivato, i nomi delle mod saranno i nomi delle loro cartelle.</str>
 
-		<str id="legacyMemoryCounter-name">Contatore di Memoria Legacy</str>
+		<str id="legacyMemoryCounter-name">Cont. Memoria Legacy</str>
 		<str id="legacyMemoryCounter-desc">Se attivato, il contatore di memoria mostrerà l'uso di memoria del GC di Haxe e il suo picco (il comportamento originale) invece della memoria di lavoro vista nel Task Manager.</str>
 
-		<str id="imguiMultiViewport-name">Multi Viewport di ImGui</str>
+		<str id="imguiMultiViewport-name">Multi-Viewport ImGui</str>
 		<str id="imguiMultiViewport-desc">Se attivato, le finestre ImGui possono essere trascinate fuori dalla finestra di visualizzazione principale. Disabilitato di base su Linux per via di bug e problemi noti.</str>
 	</group>
 </language>

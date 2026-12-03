@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <language>
 	<group name="General Editor Translations" prefix="editor.">
-		<str id="autosavingIn">Salvataggio automatico in {0} secondi{1}</str>
+		<str id="autosavingIn">Autosalvataggio in {0} secondi{1}</str>
 		<str id="autosavingCanceledSuffix">(Annullato)!</str>
 
 		<str id="ok">Ok</str>
@@ -14,15 +14,15 @@
 	</group>
 
 	<group name="UIImageExplorer" prefix="uiImageExplorer.">
-		<str id="symbol">Simbolo</str>
-		<str id="animation">Animazione</str>
+		<str id="symbol">Simboli</str>
+		<str id="animation">Animazioni</str>
 		<str id="atlas">Atlas delle texture</str>
 		<str id="spritemap">Spritemap</str>
 
 		<str id="directory">Percorso ({0}/)</str>
-		<str id="found">{0} {1} Trovato</str>
-		<str id="foundplural">{0} {1} Trovati</str>
-		<str id="notFound">#NESSUN {0} TROVATO#</str>
+		<str id="found">{0} {1} Trovato/a/a</str>
+		<str id="foundplural">{0} {1} Trovati/e</str>
+		<str id="notFound">#NESSUN/A {0} TROVATO/A#</str>
 		<str id="foundAtlas">{0} Spritemap Trovato</str>
 		<str id="foundAtlasplural">{0} Spritemaps Trovati</str>
 
@@ -34,9 +34,9 @@
 	<group name="EditorPicker" prefix="editor.">
 		<str id="alphabet.name">Editor Alfabeto</str>
 		<str id="chart.name">Editor Chart</str>
-		<str id="character.name">Editor Personaggio</str>
-		<str id="stage.name">Editor Stage</str>
-		<str id="uiDebug.name">Schermata di UI Debug</str>
+		<str id="character.name">Editor Personaggi</str>
+		<str id="stage.name">Editor Palcoscenici</str>
+		<str id="uiDebug.name">Schermata UI di Debug</str>
 		<str id="wiki.name">Wiki</str>
 		<str id="debugOptions.name">Opzioni Debug</str>
 	</group>
@@ -414,7 +414,7 @@
 					<str id="charHitbox">Hitbox Personaggio?</str>
 					<str id="charCam">Telecamera del Personaggio?</str>
 					<str id="axis">Assi XY?</str>
-					<str id="posGuide">Guide di Posizionamento dello Stage</str>
+					<str id="posGuide">Guide di Posiz. dello Stage</str>
 				</group>
 
 				<str id="topBar.animation">Animazione</str>
@@ -422,8 +422,8 @@
 					<str id="playAnim">Prova Animazione</str>
 					<str id="stopAnim">Ferma Animazione</str>
 					<str id="changeAnimUp">Cambia Animazione ↑</str>
-					<str id="changeAnimDown">ChaCambiange Animazione ↓</str>
-					<str id="playAnimOnOffset">Prova Animazione sugli Scostamenti?</str>
+					<str id="changeAnimDown">Cambia Animazione ↓</str>
+					<str id="playAnimOnOffset">Prova Animaz. sugli Scostamenti?</str>
 				</group>
 
                 <group name="CharacterPropertiesWindow" prefix="characterProperties.">
